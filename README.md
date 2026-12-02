@@ -62,6 +62,7 @@
 * [WhatTheFont](https://www.myfonts.com/WhatTheFont/): Seen a font in an image and want to know what it is? WhatTheFont will find the closest match.
 * [Typewolf](https://www.typewolf.com/): Comprehensive web typography info, suggestions for font alternatives, and links to usage in the wild.
 * [Typ.io](http://typ.io/): Typography inspiration from real websites.
+* [AltKeyCodes](https://altkeycodes.com): Searchable reference of 2,052 Unicode symbols with their Alt codes, macOS Option keys, HTML entities and CSS/JS escapes.
 
 ## Icons
 * [Flat Icon](http://flaticon.com): Thousands of free flat icons.
