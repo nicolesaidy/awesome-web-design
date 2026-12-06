@@ -105,6 +105,7 @@
 * [Marvel App](https://marvelapp.com/): Free mobile & web prototyping for designers.
 * [Atomic.io](https://atomic.io/): Free in Browser interactive design Tool.
 * [Flinto](https://www.flinto.com/):  App to create interactive and animated prototypes of designs.
+* [Kling AI](https://kling.ai/): Generative AI video and image studio with a remote MCP server for turning web mockups and UI frames into animated motion prototypes.
 
 ## Tutorials
 * [Treehouse](https://teamtreehouse.com/tracks/web-design): Brings affordable, technology education to people everywhere.
