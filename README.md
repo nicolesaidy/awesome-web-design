@@ -95,6 +95,7 @@
 * [Adobe XD](https://www.adobe.com/products/experience-design.html): Prototyping & wireframing Tool.
 * [inVision Studio](https://www.invisionapp.com/studio): Rapid prototyping, animation, built-in design systems, and collaboration.
 * [Canva](http://canva.com): Amazingly simple graphic design software.
+* [Banana Pro AI](https://bananaproai.app/uncrop): Browser-based AI photo editing tools for image uncropping, colorization, and cleanup.
 * [Framer X](https://framer.com/): Interaction Design and UX design software.
 
 ## Prototype Tools
