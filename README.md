@@ -90,6 +90,7 @@
 * [GoodUI](http://www.goodui.org/): 5 Ways You Can Get A Better UI.
 
 ## Design Tools
+* [Tatany](https://tatany.app/tattoo-to-stencil) - Browser-based AI tattoo design studio and photo-to-stencil converter.
 * [Sketch](http://sketchapp.com): A lightweight program for digital design for Mac.
 * [Figma](http://figma.com): The collaborative interface design tool.
 * [Adobe XD](https://www.adobe.com/products/experience-design.html): Prototyping & wireframing Tool.
