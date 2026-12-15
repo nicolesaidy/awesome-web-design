@@ -41,6 +41,7 @@
 * [Product Hunt](http://producthunt.com): The place to discover your next favorite thing.
 * [UI Movement](https://uimovement.com): The best UI design inspiration, every day.
 * [Pttrns](http://pttrns.com/): The finest collection of design patterns, resources and inspiration.
+* [Everyone's Design](https://everyonesdesign.pages.dev/): Reference of 76 brand design systems with color, typography, component and radius values.
 
 ## Colors
 * [Brandcolors](https://brandcolors.net/): Official colors for the world's biggest brands.
