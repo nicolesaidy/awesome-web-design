@@ -41,6 +41,7 @@
 * [Product Hunt](http://producthunt.com): The place to discover your next favorite thing.
 * [UI Movement](https://uimovement.com): The best UI design inspiration, every day.
 * [Pttrns](http://pttrns.com/): The finest collection of design patterns, resources and inspiration.
+* [Maestro B2B landing page examples](https://maestrogtm.com/b2b-ad-landing-page-examples/): Compare LinkedIn and Meta ads with the headlines and buttons on their landing pages.
 
 ## Colors
 * [Brandcolors](https://brandcolors.net/): Official colors for the world's biggest brands.
