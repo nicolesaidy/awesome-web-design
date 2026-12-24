@@ -41,6 +41,7 @@
 * [Product Hunt](http://producthunt.com): The place to discover your next favorite thing.
 * [UI Movement](https://uimovement.com): The best UI design inspiration, every day.
 * [Pttrns](http://pttrns.com/): The finest collection of design patterns, resources and inspiration.
+* [Already Funded Inspo](https://alreadyfunded.com/inspo): 3,717 real websites recorded in motion, filtered by industry, style and section.
 
 ## Colors
 * [Brandcolors](https://brandcolors.net/): Official colors for the world's biggest brands.
